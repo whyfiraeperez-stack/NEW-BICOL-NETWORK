@@ -490,7 +490,7 @@ export default function App() {
         </div>
 
         {/* Filter Controls */}
-        <div className="bg-slate-800 border border-slate-700 p-3 sm:p-4 rounded-lg shadow grid grid-cols-1 md:grid-cols-3 gap-3">
+        <div className="bg-slate-800 border border-slate-700 p-3 sm:p-4 rounded-lg shadow grid grid-cols-1 gap-3">
           <div>
             <label className="text-xs text-slate-400 font-semibold mb-1 block">
               SEARCH NAP / LCP / AREA
@@ -528,7 +528,7 @@ export default function App() {
               )}
             </div>
           </div>
-          <div>
+          <div className="hidden">
             <label className="text-xs text-slate-400 font-semibold mb-1 block">AREA</label>
             <select
               className="w-full bg-slate-900 border border-slate-700 text-white rounded py-2 px-3 text-sm focus:outline-none focus:border-blue-500"
@@ -542,7 +542,7 @@ export default function App() {
               ))}
             </select>
           </div>
-          <div>
+          <div className="hidden">
             <label className="text-xs text-slate-400 font-semibold mb-1 block">LCP CODE</label>
             <select
               className="w-full bg-slate-900 border border-slate-700 text-white rounded py-2 px-3 text-sm focus:outline-none focus:border-blue-500"
